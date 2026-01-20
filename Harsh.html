@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Professional Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #e8e8e8;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .header {
+            display: flex;
+            align-items: center;
+            padding: 30px;
+            background: #f5f5f5;
+            border-bottom: 3px solid #ddd;
+        }
+
+        .profile-img-container {
+            position: relative;
+            width: 120px;
+            height: 120px;
+            margin-right: 30px;
+        }
+
+        .profile-img {
+            overflow: hidden;
+            border: 1px solid #000;
+            width: 120px;
+            height: 120px;
+            border-radius: 8px;
+            object-fit: cover;
+            background: #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            color: #666;
+            text-align: center;
+        }
+
+        .header-text h1 {
+            font-size: 36px;
+            margin-bottom: 5px;
+            color: #333;
+        }
+
+        .header-text p {
+            font-size: 16px;
+            color: #666;
+            font-style: italic;
+        }
+
+        .info-section {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            padding: 30px;
+            border-bottom: 2px solid #eee;
+        }
+
+        .info-block h3 {
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #333;
+        }
+
+        .info-item {
+            display: grid;
+            grid-template-columns: 120px 1fr;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .info-item .mail-info-value:hover,
+        .info-item .num-info-value:hover {
+            border-bottom: 1px solid #555 !important;
+        }
+
+        .info-label {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .info-value {
+            color: #555;
+            display: flex;
+            gap: 5px;
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .social-icon {
+            width: 24px;
+            height: 24px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+
+        .languages {
+            display: flex;
+            gap: 8px;
+        }
+
+        .lang-tag {
+            background: #e0e0e0;
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        .section {
+            padding: 25px 30px;
+            border-bottom: 2px solid #eee;
+        }
+
+        .section h2 {
+            font-size: 20px;
+            margin-bottom: 15px;
+            color: #333;
+            font-weight: bold;
+        }
+
+        .section p {
+            font-size: 14px;
+            line-height: 1.6;
+            color: #555;
+        }
+
+        .edu-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        .edu-table th,
+        .edu-table td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+            font-size: 14px;
+        }
+
+        .edu-table th {
+            background: #f5f5f5;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .edu-table td {
+            color: #555;
+        }
+
+        .skills-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .skill-tag {
+            background: #e0e0e0;
+            padding: 8px 16px;
+            border-radius: 4px;
+            font-size: 13px;
+            font-weight: 600;
+            color: #333;
+        }
+
+        .projects-list {
+            margin-top: 15px;
+        }
+
+        .projects-list li {
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #000;
+        }
+
+        .projects-list a {
+            color: #0066cc;
+            text-decoration: none;
+        }
+
+        .projects-list a:hover {
+            text-decoration: underline;
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .container {
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <div class="profile-img-container">
+                <div class="profile-img"><img src="C:\Users\01\Downloads\Resume-Img.png" alt=""
+                        style="width: 100%; height: 100%; object-fit: cover;"></div>
+            </div>
+            <div class="header-text">
+                <h1>Harsh Nariya</h1>
+                <p>Front End Developer / Web Designer</p>
+            </div>
+        </div>
+
+        <!-- Contact & Personal Info -->
+        <div class="info-section">
+            <div class="info-block">
+                <h3>Contact Info:</h3>
+                <div class="info-item">
+                    <span class="info-label">Address</span>
+                    <span class="info-value">: 298, Shiv Bunglows, Umra Gam, Velanja, Surat.</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Email</span>
+                    <span class="info-value">: <div class="mail-info-value"
+                            style="width: max-content; border-bottom:1px solid #fff; transition: 0.3s linear;"><a
+                                href="mailto:harshnariya1197@gmail.com"
+                                style="text-decoration: none; color: #555;">harshnariya1197@gmail.com</a></div></span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Phone</span>
+                    <span class="info-value">: <div class="num-info-value"
+                            style="width: max-content; border-bottom:1px solid #fff; transition: 0.3s linear;"><a
+                                href="tel:+919909217031" style="text-decoration: none; color: #555;">+91 9909217031</a>
+                        </div></span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Social</span>
+                    <span class="info-value">:
+                        <div class="social-icons">
+                            <span class="social-icon">
+                                <a href="https://www.linkedin.com/in/harsh-nariya-52b63b2bb/" style="display: flex;">
+                                    <img src="C:\Users\01\Downloads\linkedin.png" alt=""
+                                        style="width: 100%; height: 100%; object-fit: cover;">
+                                </a>
+                            </span>
+                            <span class="social-icon github">
+                                <a href="https://github.com/HarshNariya1" style="display: flex;">
+                                    <img src="C:\Users\01\Downloads\github.png" alt=""
+                                        style="width: 100%; height: 100%; object-fit: cover;">
+                                </a>
+                            </span>
+                        </div>
+                    </span>
+                </div>
+            </div>
+
+            <div class="info-block">
+                <h3>Personal Info:</h3>
+                <div class="info-item">
+                    <span class="info-label">Gender</span>
+                    <span class="info-value">: Male</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">DOB</span>
+                    <span class="info-value">: 04th Mar, 2004</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Marital Status</span>
+                    <span class="info-value">: Unmarried</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Languages</span>
+                    <span class="info-value">:
+                        <div class="languages">
+                            <span class="lang-tag">English</span>
+                            <span class="lang-tag">Hindi</span>
+                            <span class="lang-tag">Gujarati</span>
+                        </div>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+        <!-- About Me Section -->
+        <div class="section">
+            <h2>About Me:</h2>
+            <p>Hello! I’m Harsh Nariya, a Front-End Developer and Web Designer with 1.7 years of hands-on professional
+                experience. I currently work with modern web platforms including <strong>Shopify, Webflow, and
+                    WordPress</strong>,
+                where I design and develop responsive, user-friendly, and performance-focused websites. In Shopify, I
+                have practical experience working with <strong>Liquid templating, JSON templates, and schema</strong> to
+                build custom
+                sections, dynamic content, and scalable theme structures. I also have strong expertise in <strong>HTML,
+                    CSS,
+                    JavaScript</strong>, and front-end frameworks, along with a solid understanding of <strong>UI/UX
+                    principles</strong>. I
+                enjoy transforming ideas into clean, functional digital experiences and continuously strive to learn new
+                technologies to deliver high-quality solutions that meet both business and user needs.
+            </p>
+        </div>
+
+        <!-- Educational Details -->
+        <div class="section">
+            <h2>Educational Details:</h2>
+            <table class="edu-table">
+                <thead>
+                    <tr>
+                        <th>Degree</th>
+                        <th>Board / University</th>
+                        <th>Year</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>S.S.C (GSEB)</td>
+                        <td>Matrix Global School</td>
+                        <td>Jun-2019 to Mar-2020</td>
+                    </tr>
+                    <tr>
+                        <td>H.S.C (GSHEB)</td>
+                        <td>Matrix Global School</td>
+                        <td> Jun-2021 to Mar-2022</td>
+                    </tr>
+                    <tr>
+                        <td>Front End Developer / Web Designer</td>
+                        <td> Creative Design and Multimedia Institute</td>
+                        <td>Jun-2023 to Nov-2024</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <!-- Extra Qualifications -->
+        <div class="section">
+            <h2>Extra Qualifications:</h2>
+            <p>I have completed web design course from creative Multimedia institute.</p>
+        </div>
+
+        <!-- Professional Skills -->
+        <div class="section">
+            <h2>Professional Skills:</h2>
+            <div class="skills-container">
+                <span class="skill-tag">Shopify (Liquid, JSON, Schema)</span>
+                <span class="skill-tag">Webflow</span>
+                <span class="skill-tag">WordPress</span>
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">UI/UX Basics</span>
+                <span class="skill-tag">Responsive Web Design</span>
+                <span class="skill-tag">Theme Customization</span>
+                <span class="skill-tag">Performance Optimization</span>
+            </div>
+        </div>
+
+        <!-- Project Works -->
+        <div class="section">
+            <h2>Project Works:</h2>
+            <ol class="projects-list">
+                <li>Modern Interior Design : <a href="https://harshnariya1.github.io/interior/?"
+                        target="_blank">https://harshnariya1.github.io/interior/</a></li>
+                <li>Professional Web Design : <a href="#">To be updated</a></li>
+                <!-- <li><a href="#" target="_blank">Your Project Link 3</a></li> -->
+            </ol>
+        </div>
+    </div>
+</body>
+
+</html>
